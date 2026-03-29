@@ -17,7 +17,6 @@
 <br />
 
 <div align="center">
-
   <a href="https://github.com/Ranjan-V">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -30,7 +29,6 @@
   <a href="https://academic-tech-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-
 </div>
 
 <br />
@@ -39,9 +37,17 @@
 I am a **Computer Science** student at **VIT** focused on the mathematics of efficient systems. My work bridges the gap between **Competitive Programming**, **Machine Learning**, and **Algorithmic Trading**.
 
 - 🏛️ **Core Focus:** Machine Learning, Reinforcement Learning, Algorithms, and Core CS Topics.
-- 🔭 **Current R&D:** Deep Reinforcement Learning and Algorithmic Game Theory, Machine Learning Systems and it's integration with Quantum Machine Learning
+- 🔭 **Current R&D:** Deep Reinforcement Learning, Algorithmic Game Theory, and the integration of ML Systems with Quantum Computing.
 - 🍎 **Impact:** Founder of **RISE Foundation**, mentoring 1000+ students to democratize tech education, and technical educator to 1,000+ learners on YouTube.
 - 🏆 **Competency:** **Codeforces Master (Rating: 2213, Top 0.008%)** | **LeetCode Guardian (Rating: 2531, Top 0.17%)** | **HackerRank Project Euler (Top 0.08%, Rank: 200)**.
+
+---
+
+### 💼 Experience & Research
+
+* **Machine Learning Engineer Intern** @ *Invisible Technologies* | Enhanced multilingual LLM accuracy by 32% through iterative training and hyperparameter tuning.
+* **Software Development Engineer Intern** @ *Bluestock Fintech* | Engineered a high-performance Python backend for algorithmic trading, reducing execution latency by 40%.
+* **Research Paper (Under Review - IEEE Access)** | *Multi-Objective Evolutionary Optimization for Fair Facility Location on Real-World Urban Road Networks.*
 
 ---
 
@@ -50,24 +56,32 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=python" width="50" height="50" alt="Python" />
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
         <br><b>Python</b>
       </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=cpp" width="50" height="50" alt="C++" />
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
         <br><b>C++</b>
       </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=java" width="50" height="50" alt="Java" />
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
         <br><b>Java</b>
       </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=c" width="50" height="50" alt="C" />
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
         <br><b>C</b>
       </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=linux" width="50" height="50" alt="Linux" />
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" />
+        <br><b>PyTorch</b>
+      </td>
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL" />
+        <br><b>SQL</b>
+      </td>
+      <td align="center" width="90">
+        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
         <br><b>Linux</b>
       </td>
     </tr>
@@ -75,12 +89,11 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
 
   <br/>
   
-  <img src="https://img.shields.io/badge/NumPy-Mathematical_Computing-013243?style=flat&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-Scientific_Computing-8CAAE6?style=flat&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-Machine_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-ML_Library-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
 </div>
 
 ---
@@ -96,8 +109,15 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
 ---
 
 ### 📊 Algorithmic Metrics
+
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ranjan-V&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ranjan-V&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ranjan-V&theme=tokyonight&hide_border=true&background=0d1117" width="48%" />
 </div>
 
