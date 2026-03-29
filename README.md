@@ -4,13 +4,13 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=33CCFF&center=true&vCenter=true&width=800&lines=Competitive+Programmer+%7C+Aspiring+Quant" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=4000&pause=1000&color=33CCFF&center=true&vCenter=true&width=900&lines=Competitive+Programmer+%7C+ML-RL+Researcher+%7C+Aspiring+Quant" alt="Typing Animation" />
   </a>
 </div>
 
 <div align="center">
   <p style="font-size: 18px; font-weight: bold; color: #a2a2a2;">
-    Building Low Latency Systems • Developing ML Models • Revolutionizing Career Choices for High School Students in India
+    Building Low-Latency Systems • Developing ML Models • Mentoring 1000+ Students via RISE Foundation
   </p>
 </div>
 
@@ -27,7 +27,7 @@
   <a href="https://linkedin.com/in/ranjan-001-v">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://my-portfolio-three-ecru-54.vercel.app/">
+  <a href="https://academic-tech-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 
@@ -36,12 +36,12 @@
 <br />
 
 ### 👨‍💻 Executive Summary
-I am a **Computer Science** student at **VIT** focused on the mathematics of efficient systems. My work bridges the gap between **Competitive Programming**, **Quantitative Finance**, and **Social Impact**.
+I am a **Computer Science** student at **VIT** focused on the mathematics of efficient systems. My work bridges the gap between **Competitive Programming**, **Machine Learning**, and **Algorithmic Trading**.
 
-- 🏛️ **Core Focus:** Competitive Programming, Market Microstructure, Algorithmic Trading and Hedge Funds.
-- 🔭 **Current R&D:** Building a **Limit Order Book (LOB)** engine with **Poisson-based order flow**.
-- 🍎 **Impact:** Founder of **RISE Foundation**, mentoring 500+ students to democratize tech education.
-- 🏆 **Competency:** **CodeChef 6-Star** (Top 0.1%) | **Codeforces Candidate Master** | **LeetCode Guardian** | **Project Euler Global Rank of-195**.
+- 🏛️ **Core Focus:** Machine Learning, Reinforcement Learning, Algorithms, and Core CS Topics.
+- 🔭 **Current R&D:** Deep Reinforcement Learning and Algorithmic Game Theory, Machine Learning Systems and it's integration with Quantum Machine Learning
+- 🍎 **Impact:** Founder of **RISE Foundation**, mentoring 1000+ students to democratize tech education, and technical educator to 1,000+ learners on YouTube.
+- 🏆 **Competency:** **Codeforces Master (Rating: 2213, Top 0.008%)** | **LeetCode Guardian (Rating: 2531, Top 0.17%)** | **HackerRank Project Euler (Top 0.08%, Rank: 200)**.
 
 ---
 
@@ -59,16 +59,16 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
         <br><b>C++</b>
       </td>
       <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=linux" width="50" height="50" alt="Linux" />
-        <br><b>Linux</b>
-      </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=matlab" width="50" height="50" alt="Matlab" />
-        <br><b>Matlab</b>
-      </td>
-      <td align="center" width="110">
         <img src="https://skillicons.dev/icons?i=java" width="50" height="50" alt="Java" />
         <br><b>Java</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://skillicons.dev/icons?i=c" width="50" height="50" alt="C" />
+        <br><b>C</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://skillicons.dev/icons?i=linux" width="50" height="50" alt="Linux" />
+        <br><b>Linux</b>
       </td>
     </tr>
   </table>
@@ -78,7 +78,8 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
   <img src="https://img.shields.io/badge/NumPy-Mathematical_Computing-013243?style=flat&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/SciPy-Scientific_Computing-8CAAE6?style=flat&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Statsmodels-Statistical_Models-3F4F75?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-Machine_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-ML_Library-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
 
 </div>
 
@@ -88,9 +89,9 @@ I am a **Computer Science** student at **VIT** focused on the mathematics of eff
 
 | **Project** | **Domain** | **Impact** |
 | :--- | :--- | :--- |
-| **Market Simulation Engine** | **Quant Finance** | Developed a Limit Order Book (LOB) engine simulating trade execution using Poisson processes. |
-| **Legal-Analyser** | **NLP / GenAI** | Summarizes legal docs with **91% accuracy** in key risk detection. |
-| **Optimization Logic** | **Backend / Perf** | Reduced processing time by **40%** at Bluestock Fintech via algorithmic optimization. |
+| **Deep RL Market Maker** | **Machine Learning** | Developed an end-to-end RL system outperforming classical models by 4.3% in simulated market making (Sharpe: 0.33 vs -2.65). |
+| **Global Latency Arbitrage Simulator** | **Low-Latency / C++** | Built an HFT simulator optimizing geographic centrality across 253 nodes, achieving a 60% execution latency reduction. |
+| **Order Flow Imbalance in Crypto** | **Data Science** | Engineered 37 predictive features for an XGBoost model analyzing 438k+ L2 snapshots, achieving 58% directional accuracy. |
 
 ---
 
